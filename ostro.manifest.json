@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "type": "skills",
+  "slug": "react-chunk-ui-architect",
+  "displayName": "React Chunk & Persistent URL State UI",
+  "version": "1.0.0",
+  "category": "frontend",
+  "tags": [
+    "react",
+    "frontend",
+    "tailwind",
+    "routing",
+    "lazy"
+  ],
+  "publisherTier": "official_default",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Guides chunk-based React.lazy component hierarchies, persistent URL query state on refresh, and clean hook/presentation separation.",
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/react-chunk-ui-architect#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/react-chunk-ui-architect/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/react-chunk-ui-architect.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/react-chunk-ui-architect"
+  }
+}
